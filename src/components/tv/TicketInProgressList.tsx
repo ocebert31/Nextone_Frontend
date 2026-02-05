@@ -1,3 +1,5 @@
+
+
 import { CurrentTicketProps, TvTicket } from "@/types/tv.types";
 import { useEffect, useState } from "react";
 
